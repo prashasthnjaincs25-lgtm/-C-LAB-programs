@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\admin\desktop\1wn25cs182\main.c
+	<stdio.h>
+	<stdlib.h>
+
+1790566152 source:c:\users\admin\desktop\1wn25cs182\stacks.c
+	<process.h>
+	<stdio.h>
+
